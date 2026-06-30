@@ -1,0 +1,11 @@
+name: motus
+channels:
+  - conda-forge
+  - bioconda
+dependencies:
+  - python=3.12
+  - bwa=0.7.19
+  - vsearch
+  - pip
+  - pip:
+      - motus-tool==4.0.4
